@@ -9705,3 +9705,95 @@ Geniş tanker filomuz ve deniz araçlarımızla Tüpraş bağlı ortaklığı ol
 • Good command of Maritime English,
 • Commitment to a long-term career with the company.
 • Knowledge of Nozzle, SAP or similar software is preferred.",fallback_website,en,"Since 1974, Ditaş Tankers has been one of the leading companies in the Turkish maritime industry. As a member of Koç Group, we take pride in operating Türkiye’s largest Turkish-flagged tanker fleet. While proudly…"
+7836cd1717a119e1,failed|missing_application,2026-12-19T21:16:38.392696,,,Senior DevOps Engineer,Full-time,,6 - 10 Years,Beykoz,Financial Services,2026-09-18,2027-03-19,"About us We are a software development company. What you'll do.
+
+• ⁠ ⁠Design, build and own our cloud infrastructure on AWS with infrastructure as code
+
+• ⁠ ⁠Build and maintain CI/CD pipelines for backend, web and mobile applications
+
+• ⁠ ⁠Run highly available, secure and low-latency production systems across multiple availability zones
+
+• ⁠ ⁠Set up and own observability: metrics, logs, traces, alerting and dashboards
+
+• ⁠ ⁠Own backup, disaster recovery and restore drills
+
+• ⁠ ⁠Work closely with developers on deployments, performance and security
+
+• ⁠ ⁠Take part in incident response and an on-call rotation What we're looking for
+
+• ⁠ ⁠10+ years of Dev Ops, SRE or platform engineering experience
+
+• ⁠ ⁠Strong AWS experience: VPC, IAM, ECS or EKS, RDS, Elasti Cache, S 3, KMS, Secrets Manager, Cloud Watch
+
+• ⁠ ⁠Strong Terraform (or similar infrastructure as code) skills: modules, state management, multiple environments
+
+• ⁠ ⁠Experience running Apache Kafka in production, ideally Amazon MSK: replication, partitions, monitoring, upgrades
+
+• ⁠ ⁠Experience operating Postgre SQL in production: Multi-AZ, failover, point-in-time recovery, backups, performance tuning
+
+• ⁠ ⁠Experience designing backup and disaster recovery strategies with defined RPO and RTO, including cross-region recovery
+
+• ⁠ ⁠Strong Docker and container experience; building secure, minimal images
+
+• ⁠ ⁠Experience building CI/CD pipelines (Git Hub Actions, Git Lab CI or similar), including zero-downtime deployments and database migrations
+
+• ⁠ ⁠Hands-on observability experience: Open Telemetry, Prometheus, Grafana, Loki or similar, alerting and on-call tools
+
+• ⁠ ⁠Strong security mindset: least-privilege IAM, network segmentation, secrets management, encryption, vulnerability scanning, audit logging
+
+• ⁠ ⁠Experience with CDN, WAF and DDo S protection (Cloudflare or similar)
+
+• ⁠ ⁠Experience running identity providers such as Keycloak in production
+
+• ⁠ ⁠Good Linux, networking and scripting skills (Bash, Python or Go)
+
+• ⁠ ⁠Good written English Nice to have
+
+• ⁠ ⁠Experience in crypto, fintech, payments or trading platforms
+
+• ⁠ ⁠Experience with high-availability, low-latency systems and leader election / failover patterns
+
+• ⁠ ⁠Experience with Kubernetes
+
+• ⁠ ⁠Experience with AWS Backup, immutable backups and ransomware protection
+
+• ⁠ ⁠Experience with Redis or Valkey in production
+
+• ⁠ ⁠Experience with mobile app CI/CD (Expo EAS, Fastlane, App Store and Google Play releases)
+
+• ⁠ ⁠Experience with compliance frameworks such as ISO 27001 or SOC 2
+
+• ⁠ ⁠Experience with load testing and capacity planning
+
+• ⁠ ⁠Experience with cost optimization on AWS",,https://www.linkedin.com/company/maksivo-technology,Maksivo Technology,https://media.licdn.com/dms/image/v2/D4D0BAQHv6Zg-o0gB1Q/company-logo_200_200/B4DaJ.jc7dGYAI-/0/1797419552811?e=2147483647&v=beta&t=cWGJq_-A3BQGU-pe0pfoPwqxxaqS8Es6kbw-jemnH6M,Financial Services,,Privately Held,,,"<p>About us</p><p>We are a software development company.</p><p><br></p><p>What you'll do</p><p>•⁠&nbsp;⁠Design, build and own our cloud infrastructure on AWS with infrastructure as code</p><p>•⁠&nbsp;⁠Build and maintain CI/CD pipelines for backend, web and mobile applications</p><p>•⁠&nbsp;⁠Run highly available, secure and low-latency production systems across multiple availability zones</p><p>•⁠&nbsp;⁠Set up and own observability: metrics, logs, traces, alerting and dashboards</p><p>•⁠&nbsp;⁠Own backup, disaster recovery and restore drills</p><p>•⁠&nbsp;⁠Work closely with developers on deployments, performance and security</p><p>•⁠&nbsp;⁠Take part in incident response and an on-call rotation</p><p><br></p><p>What we're looking for</p><p>•⁠&nbsp;⁠10+ years of DevOps, SRE or platform engineering experience</p><p>•⁠&nbsp;⁠Strong AWS experience: VPC, IAM, ECS or EKS, RDS, ElastiCache, S3, KMS, Secrets Manager, CloudWatch</p><p>•⁠&nbsp;⁠Strong Terraform (or similar infrastructure as code) skills: modules, state management, multiple environments</p><p>•⁠&nbsp;⁠Experience running Apache Kafka in production, ideally Amazon MSK: replication, partitions, monitoring, upgrades</p><p>•⁠&nbsp;⁠Experience operating PostgreSQL in production: Multi-AZ, failover, point-in-time recovery, backups, performance tuning</p><p>•⁠&nbsp;⁠Experience designing backup and disaster recovery strategies with defined RPO and RTO, including cross-region recovery</p><p>•⁠&nbsp;⁠Strong Docker and container experience; building secure, minimal images</p><p>•⁠&nbsp;⁠Experience building CI/CD pipelines (GitHub Actions, GitLab CI or similar), including zero-downtime deployments and database migrations</p><p>•⁠&nbsp;⁠Hands-on observability experience: OpenTelemetry, Prometheus, Grafana, Loki or similar, alerting and on-call tools</p><p>•⁠&nbsp;⁠Strong security mindset: least-privilege IAM, network segmentation, secrets management, encryption, vulnerability scanning, audit logging</p><p>•⁠&nbsp;⁠Experience with CDN, WAF and DDoS protection (Cloudflare or similar)</p><p>•⁠&nbsp;⁠Experience running identity providers such as Keycloak in production</p><p>•⁠&nbsp;⁠Good Linux, networking and scripting skills (Bash, Python or Go)</p><p>•⁠&nbsp;⁠Good written English</p><p><br></p><p>Nice to have</p><p>•⁠&nbsp;⁠Experience in crypto, fintech, payments or trading platforms</p><p>•⁠&nbsp;⁠Experience with high-availability, low-latency systems and leader election / failover patterns</p><p>•⁠&nbsp;⁠Experience with Kubernetes</p><p>•⁠&nbsp;⁠Experience with AWS Backup, immutable backups and ransomware protection</p><p>•⁠&nbsp;⁠Experience with Redis or Valkey in production</p><p>•⁠&nbsp;⁠Experience with mobile app CI/CD (Expo EAS, Fastlane, App Store and Google Play releases)</p><p>•⁠&nbsp;⁠Experience with compliance frameworks such as ISO 27001 or SOC 2</p><p>•⁠&nbsp;⁠Experience with load testing and capacity planning</p><p>•⁠&nbsp;⁠Experience with cost optimization on AWS</p>",https://tr.linkedin.com/jobs/view/senior-devops-engineer-at-maksivo-technology-4501168224,2027-03-19,,Senior DevOps Engineer,"About us We are a software development company. What you'll do.
+• ⁠ ⁠Design, build and own our cloud infrastructure on AWS with infrastructure as code
+• ⁠ ⁠Build and maintain CI/CD pipelines for backend, web and mobile applications
+• ⁠ ⁠Run highly available, secure and low-latency production systems across multiple availability zones
+• ⁠ ⁠Set up and own observability: metrics, logs, traces, alerting and dashboards
+• ⁠ ⁠Own backup, disaster recovery and restore drills
+• ⁠ ⁠Work closely with developers on deployments, performance and security
+• ⁠ ⁠Take part in incident response and an on-call rotation What we're looking for
+• ⁠ ⁠10+ years of Dev Ops, SRE or platform engineering experience
+• ⁠ ⁠Strong AWS experience: VPC, IAM, ECS or EKS, RDS, Elasti Cache, S 3, KMS, Secrets Manager, Cloud Watch
+• ⁠ ⁠Strong Terraform (or similar infrastructure as code) skills: modules, state management, multiple environments
+• ⁠ ⁠Experience running Apache Kafka in production, ideally Amazon MSK: replication, partitions, monitoring, upgrades
+• ⁠ ⁠Experience operating Postgre SQL in production: Multi-AZ, failover, point-in-time recovery, backups, performance tuning
+• ⁠ ⁠Experience designing backup and disaster recovery strategies with defined RPO and RTO, including cross-region recovery
+• ⁠ ⁠Strong Docker and container experience; building secure, minimal images
+• ⁠ ⁠Experience building CI/CD pipelines (Git Hub Actions, Git Lab CI or similar), including zero-downtime deployments and database migrations
+• ⁠ ⁠Hands-on observability experience: Open Telemetry, Prometheus, Grafana, Loki or similar, alerting and on-call tools
+• ⁠ ⁠Strong security mindset: least-privilege IAM, network segmentation, secrets management, encryption, vulnerability scanning, audit logging
+• ⁠ ⁠Experience with CDN, WAF and DDo S protection (Cloudflare or similar)
+• ⁠ ⁠Experience running identity providers such as Keycloak in production
+• ⁠ ⁠Good Linux, networking and scripting skills (Bash, Python or Go)
+• ⁠ ⁠Good written English Nice to have
+• ⁠ ⁠Experience in crypto, fintech, payments or trading platforms
+• ⁠ ⁠Experience with high-availability, low-latency systems and leader election / failover patterns
+• ⁠ ⁠Experience with Kubernetes
+• ⁠ ⁠Experience with AWS Backup, immutable backups and ransomware protection
+• ⁠ ⁠Experience with Redis or Valkey in production
+• ⁠ ⁠Experience with mobile app CI/CD (Expo EAS, Fastlane, App Store and Google Play releases)
+• ⁠ ⁠Experience with compliance frameworks such as ISO 27001 or SOC 2
+• ⁠ ⁠Experience with load testing and capacity planning
+• ⁠ ⁠Experience with cost optimization on AWS",not_found,en,"About us We are a software development company. What you'll do. ⁠ ⁠Design, build and own our cloud infrastructure on AWS with infrastructure as code ⁠ ⁠Build and maintain CI/CD pipelines for backend, web and mobile…"
+b4de4a252f31c9e5,posted,2026-12-19T21:18:18.376340,53015,https://turkey.mimusjobs.com/job/kaporta-boya-formeni-e4ecb8c8d39949a1/,Kaporta Boya Formeni,Full Time,Master's Degree,,Eyüpsultan,Administration & Operations,2026-12-09,2027-03-19,"Kar Grup bünyesinde faaliyet gösteren Toyotamarkamızda görevlendirilmek üzere “Kaporta Boya Formeni'' arayışımız bulunmaktadır.İş TanımıKaporta ve boya süreçlerine teknik açıdan hâkim, Kaporta ve Boya atölyesinde iş dağıtımını sağlamak ve işleyişin kontrol edilmesi, Hasar onarım süreçlerinde bilgi sahibi olup hasarlı araçlara ekspertiz yapılması, Boya malzemeleri ve atölye ekipmanlarının kullanımının takibi, Onarımı biten işlerin kontrolünü sağlanması, Eksperler ile görüşüp süreci ilerletmek, Parça iadeleri ile ilgilenilmesi,İş planlama, tertip ve düzen sağlayabilen. Genel Nitelikler En lise mezunu veya MYO mezunu, Otomotiv kaporta boya alanında en az 10 yıl deneyimli, Planlama ve problem çözme yeteneğine sahip, takım çalışmasına yatkın, Dinamik çalışma temposuna uyum sağlayabilecek, Erkek adaylar için askerlik hizmetini tamamlamış ya da muaf, Kar Grup Otomotiv bünyesinde, Toyota markasının kalite ve müşteri memnuniyeti odaklı yaklaşımına katkı sağlayacak, başarı odaklı ekibimizin bir parçası olmak istiyorsanız başvurularınızı bekliyoruz.İletişim: insan. kaynaklari@kargrup. com.",insan.kaynaklari@kargrup.com,https://tr.linkedin.com/company/kargrup,Kar Grup,https://media.licdn.com/dms/image/v2/C4D0BAQFPvz-DHSlcBg/company-logo_200_200/company-logo_200_200/0/1630551587650/kar_otomotiv_logo?e=2147483647&v=beta&t=vPxZghVVkw_VbIzW0I8dXawfHNQurOfYtsLDxHvaYQc,,,,http://www.kargrup.com,,Kar Grup 30 yılı aşkın süredir otomotiv sektörünün en iyi üyelerinden biri olarak her yıl büyüyerek hizmet vermeye tüm hızıyla devam etmektedir. Şirket Kubilay Ercan Erdem tarafından 1986 yılında faaliyete geçirilmiştir.,https://tr.linkedin.com/jobs/view/kaporta-boya-formeni-at-kar-group-4501166271,2027-03-19,,Kaporta Boya Formeni,"Kar Grup bünyesinde faaliyet gösteren Toyotamarkamızda görevlendirilmek üzere “Kaporta Boya Formeni'' arayışımız bulunmaktadır.İş TanımıKaporta ve boya süreçlerine teknik açıdan hâkim, Kaporta ve Boya atölyesinde iş dağıtımını sağlamak ve işleyişin kontrol edilmesi, Hasar onarım süreçlerinde bilgi sahibi olup hasarlı araçlara ekspertiz yapılması, Boya malzemeleri ve atölye ekipmanlarının kullanımının takibi, Onarımı biten işlerin kontrolünü sağlanması, Eksperler ile görüşüp süreci ilerletmek, Parça iadeleri ile ilgilenilmesi,İş planlama, tertip ve düzen sağlayabilen. Genel Nitelikler En lise mezunu veya MYO mezunu, Otomotiv kaporta boya alanında en az 10 yıl deneyimli, Planlama ve problem çözme yeteneğine sahip, takım çalışmasına yatkın, Dinamik çalışma temposuna uyum sağlayabilecek, Erkek adaylar için askerlik hizmetini tamamlamış ya da muaf, Kar Grup Otomotiv bünyesinde, Toyota markasının kalite ve müşteri memnuniyeti odaklı yaklaşımına katkı sağlayacak, başarı odaklı ekibimizin bir parçası olmak istiyorsanız başvurularınızı bekliyoruz.İletişim: insan. kaynaklari@kargrup. com.",s5_desc_email,en,"Kar Grup bünyesinde faaliyet gösteren Toyotamarkamızda görevlendirilmek üzere “Kaporta Boya Formeni'' arayışımız bulunmaktadır.İş TanımıKaporta ve boya süreçlerine teknik açıdan hâkim, Kaporta ve Boya atölyesinde iş…"
