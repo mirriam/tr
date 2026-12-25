@@ -1,4 +1,89 @@
 Job Title,Job Type,Job Qualifications,Job Experience,Job Location,Job Field,Date Posted,Deadline,Job Description,Application,Company URL,Company Name,Company Logo,Company Industry,Company Founded,Company Type,Company Website,Company Address,Company Details,Job URL,Estimated Deadline,Salary Range
+RF System & Electrical Engineer,Full-time,PhD / Doctorate,3 - 5 Years,"Ankara, Türkiye","Technology, Information and Internet",2026-12-19,2027-03-25,"Job DescriptionWe are looking for ahands-on, jack-of-all-trades RF System Engineerwho can bridge RF system engineering and ground/industrial electrical systems. You will work closely with multi-disciplinary engineering teams and technicians to specify, integrate, test, and document complete end-to-end systems—from RF front ends and interconnects to power, control, and networking. Responsibilities.
+
+• Architect, specify, and integrate electrical and RF subsystems into a cohesive, deployable system.
+
+• Drive RF system engineering using primarily COTS components: define requirements, evaluate vendor options, select parts, and coordinate procurement.
+
+• Develop and maintain link budgets for signals of interest, incorporating line-of-sight constraints, geometry, antenna patterns, propagation effects, and system margins.
+
+• Define RF signal chains and their interconnections, including practical use of attenuators, terminators, filters, couplers, circulators, mixers, switches, LNAs/LNBs, splitters/diplexers, oscillators, and RF switching.
+
+• Maintain working knowledge of common antenna families (e. g., spiral, horn, dipole) and their real-world implications on coverage, polarization, pointing tolerance, and link margin.
+
+• Lead ground/field electrical design with emphasis on safe, robust power wiring: AWG sizing, current capacity, temperature derating, protection devices, safety practices, and lightning protection concepts.
+
+• Design and review grounding and bonding strategies for both DC power systems and RF systems; ensure low-impedance returns, appropriate shielding practices, and minimization of ground loops and apply strong EMI/EMC intuition during architecture and wiring/harness decisions; identify and mitigate noise coupling paths early in the design.
+
+• Own industrial control and digital communications integration: Modbus and CAN bus, plus I 2 C, SPI, UART, RS-232/RS-485/RS-422, and practical interfacing considerations (termination, isolation, common-mode, grounding, cabling) and apply basic signal integrity and cable practices
+
+• Support Ethernet/networked system integration at a practical level (physical layer basics, cabling, connectors, shielding, EMI considerations, and deployment realities).
+
+• Select and integrate rugged interconnects: automotive and military-grade connectors (sealing, strain relief, pin density, current rating, shielding/backshells, and maintainability).
+
+• Apply environmental requirements (including MIL-STD-810 concepts) to electrical design decisions affecting wiring, connectors, enclosures, and component selection.
+
+• Build bench setups and hardware-in-the-loop rigs; prototype, integrate, assemble, and troubleshoot systems hands-on.
+
+• Validate and troubleshoot using lab instrumentation (VNA, oscilloscope, signal generators, multimeters, power meters, DC supplies, etc.).
+
+• Create and maintain system documentation: block diagrams, wiring diagrams, RF/DC/serial/Ethernet schematics, ICD/IDD-style interfaces, and test/verification procedures.
+
+• Provide engineering support to technicians and cross-functional teams during integration, deployment, and operations; communicate clearly across engineering disciplines. Minimum Qualifications
+
+• Bachelor’s degree in Electrical Engineering.
+
+• 3+ years of relevant industry experiencein roles involving RF/electrical system integration, ground infrastructure, industrial controls, or adjacent complex hardware systems.
+
+• Strong fundamentals in electronics, system integration, and first-principles engineering problem solving.
+
+• Demonstrated hands-on capability: comfortable building, wiring, reworking, and debugging real hardware in a lab/field environment.
+
+• Solid understanding of RF system concepts and practical component behavior (noise figure/noise temperature, dynamic range/SFDR, nonlinearity/IP 3, filtering, gain distribution).
+
+• Ability to derive and defend link budgets, including geometry/Lo S constraints and antenna pattern implications on margin.
+
+• Practical familiarity with RF components and interconnects, including connectors, cables, adapters, and measurement considerations.
+
+• Strong grounding/bonding intuition for both DC and RF systems; familiarity with lightning protection concepts and site grounding considerations.
+
+• Experience with power wiring and harnessing fundamentals: conductor sizing, insulation/derating concepts, protection, and safe layout practices.
+
+• Working knowledge of industrial and embedded communications: Modbus, CAN, I 2 C, SPI, UART, RS-232/RS-485/RS-422; comfortable diagnosing bus-level issues.
+
+• Familiarity with Ethernet fundamentals and physical integration considerations.
+
+• Comfortable reading and producing clear schematics, wiring diagrams, and interface documentation; ability to follow manuals and procedures precisely.
+
+• Python (or similar) for automation, test scripting, data analysis, or light embedded/controls tasks.
+
+• Proficiency with lab test equipment: VNA and oscilloscope required; familiarity with signal generators, multimeters, power supplies, and power meters.
+
+• Ability to collaborate effectively with engineers across disciplines and with technicians; strong communication and documentation habits. Preferred Qualifications
+
+• Strong familiarity with RF/microwave COTS vendor ecosystems and selection tradeoffs (performance, availability, environmental suitability, integration risk).
+
+• Working knowledge of EMI/EMC practices and debugging methodology (coupling paths, shielding, filtering, grounding, cable routing).
+
+• Some exposure to MIL-STD documents (e. g., MIL-STD-810) and how environmental requirements flow into connector/harness/mechanical/electrical decisions.
+
+• Experience with Visio and electrical CAD tools (Autodesk, Altium, or equivalent) for schematics/wiring/harness documentation.
+
+• Basic-to-intermediate soldering and rework skills.
+
+• Understanding of Software Defined Radio (SDR) architectures and workflows (configuration, RF bring-up, calibration, recording/streaming, and verification) is a plus.
+
+• Exposure to software-defined defense concepts (e. g., modular EW/ELINT-oriented RF chains, adaptable waveforms, rapid reconfiguration, and system-level tradeoffs) is a plus. Benefits:
+
+• Competitive salary and a comprehensive benefits package, including health insurance and fuel support.
+
+• Continued support for candidates currently enrolled in a master's or doctoral program.
+
+• Opportunities for continuous professional growth and skill development.
+
+• Engage in a collaborative and innovative work environment.
+
+• Enjoy a positive and enriching work environment, situated in a desirable location.",https://calico-teknoloji.com/careers,https://www.linkedin.com/company/calico-teknoloji,Calico Teknoloji,https://calico-teknoloji.com/calico_filled_theme_dark.svg,"Technology, Information and Internet",2025,Privately Held,https://calico-teknoloji.com/,,"Our expertise in Software Defined Radios, DSP, SIGINT, ELINT, Passive Surveillance, and Geospatial Intelligence and our plug and play solutions in air traffic control, air surveillance, drone protection, and situational awareness provide our customers with the tools to adapt and succeed in a rapidly changing modern environment.",https://tr.linkedin.com/jobs/view/rf-system-electrical-engineer-at-calico-teknoloji-4504258278,2027-03-25,
 Üst Düzey Yönetici Asistanı,Full-time,Master's Degree,,Ankara,Administration & Operations,2026-12-24,2027-03-25,"Sektörünün önde gelen kurumlarından biri olan müşterimiz için, Ankara ofisinde çalışacakÜst Düzey Yönetici Asistanıarıyoruz.İş TanımıYöneticinin Ankara'daki programını, takvimini ve toplantılarını planlamak. Toplantı hazırlıklarını yapmak, alınan kararları ve takip edilecek işleri izlemek Resmi ve kurum içi yazışmaları, evrak ve dokümantasyon süreçlerini yönetmek; e-posta trafiğini takip etmek Yapay zeka destekli araçlar ve dijital tasarım uygulamalarından yararlanarak sunum ve raporları hızla hazırlamak, güncellemek ve görsel açıdan güçlendirmekÜst düzey protokol, karşılama ve ağırlama süreçlerini güler yüzlü ve kurumsal temsile uygun şekilde yürütmek Gerektiğinde İstanbul'daki programlarda yöneticiye eşlik etmek. Aranan NiteliklerÜniversitelerin tercihen lisans bölümlerinden mezun (deneyimli ön lisans mezunlarının başvuruları da değerlendirilecektir)En az 8 yıl yönetici asistanlığı deneyimi olan; bu sürenin en az 3 yılında büyük ölçekli bir kurumda genel müdür yardımcısı veya üzeri düzeyde bir yöneticiyle çalışmışKurumlar arası resmi yazışma, protokol ve hitap kurallarına hakim; üst düzey ziyaretçi ağırlama deneyimi olan MS Office programlarını ileri düzeyde kullanan; yapay zeka araçlarını ve sunum görselleştirme uygulamalarını iş akışında aktif kullananİyi seviyede İngilizce bilgisine sahip (yazışma ve doküman takibi yapabilecek düzeyde)Ankara'da ikamet eden.",http://www.TrioHRC.com,https://tr.linkedin.com/company/trioconsulting,Trio Consulting,https://media.licdn.com/dms/image/v2/C510BAQFQV9B5wbHn-g/company-logo_200_200/company-logo_200_200/0/1631374112461?e=2147483647&v=beta&t=6w4K_Wd2_5EsKYM7wLZkIn-Yzn1fJxHm7-42nu5aUg0,,,,http://www.TrioHRC.com,,"Trio Consulting olarak, 2003 yılından bugüne kadar; bir çok ulusal, uluslar arası ve bölgesel işletmeye iş ortaklığı bakış açısıyla;
  
 · Yönetim Danışmanlığı (Stratejik Yönetim, Değişim Yönetimi ve Yönetim Kurulu Danışmanlığı)
@@ -5231,10 +5316,3 @@ Daha hızlı, tasarruf sağlayan, kolay ulaşılabilen bir müşteri deneyimi su
 Müşteri deneyimi uçtan uca bir süreç olduğu için; Deneyim Tasarımı, Kalite & Araştırma Yönetimi gibi danışmanlık hizmetlerimiz ile bu deneyimin tasarım aşamasını da analitik bir bakış açısıyla sunuyoruz.
 
 Ana hizmetlerimiz içerisinde yer alan çağrı hizmetlerimizi ise sadece ses kanalı ile vermekle kalmayıp, görüntülü görüşme ve otomatik sesli yanıt sistemleri (IVR) ile destekleyerek müşterilerimize eşsiz bir deneyim yaşatıyoruz.",https://tr.linkedin.com/jobs/view/react-native-developer-at-turkcell-global-bilgi-4503161662,2027-03-23,
-Senior Brand Manager (Doritos),Full-time,Master's Degree,6 - 10 Years,"İstanbul, Türkiye",Food and Beverage Services,2026-12-18,2027-03-23,"Overview At Pepsi Co, you’ll discover a place where our mission is to create smiles around the world. With a portfolio of more than 500 beloved brands including, Pepsi, Doritos and Lipton Ice Tea, our work touches millions of people every day. At the heart of the company is a team of thinkers, creators, and problem-solvers who collaborate to innovate and turn ideas into action. Driven by innovation and a focus on creating joyful moments through food and drinks, our decisions are guided by consumer centricity, creating opportunities for our associates to do meaningful work and make a lasting impact in the communities we serve. Whatever your role, you’ll be part of a global community that values your ideas and empowers you to make an impact, on your career and on the world around you. We are looking for a Senior Brand Manager - Deploy (Doritos) based in İstanbul to lead the strategy, performance, and innovation agenda of iconic brands in Türkiye. Responsibilities Own the Doritos Deploy strategy and convert the brand vision into a prioritized annual and multi-year growth roadmap, making clear choices across audiences, occasions, channels, platforms and investment. Lead continuous diagnosis of category, competitor, consumer, shopper and brand performance; identify emerging market-share risks and growth opportunities, and trigger timely strategic and executional interventions. Set a demanding commercial agenda for Sales and Trade Marketing by defining channel and customer growth priorities, challenging execution plans and ensuring brand priorities are embedded in JBP, customer plans and field execution scorecards. Own the end-to-end 360-degree deployment of the Formula 1 partnership in Turkiye across communications, media, digital, PR, experiential, shopper, customers, packaging and promotions; ensure rights compliance, global/local alignment and measurable brand and commercial return Lead integrated campaign and platform deployment from brief to media-to-shelf execution, setting the bar for creative quality, cultural relevance, reach, engagement and conversion while resolving cross-functional trade-offs at pace. Lead AOP, activation calendar, Brand Audit and key performance forums; synthesize multiple data sources into executive-level narratives, recommendations, scenarios and clear actions. Co-lead the Doritos Deploy A&M budget and recommend resource allocation across platforms, channels and touchpoints based on expected incremental impact, ROI and strategic importance; course-correct spend as performance evolves. Lead local commercialization and go-to-market of NPDs, LTOs and packaging initiatives, integrating consumer proposition, customer sell-in, supply readiness and launch excellence while proactively managing risks and dependencies. Deliver annual brand and business outcomes including volume, net revenue, profitability, market share, penetration, brand equity and execution KPIs, balancing short-term recovery with sustainable long-term brand growth. Qualifications University degree in Marketing, Business Administration, Engineering or a related discipline; postgraduate qualification is an advantage. 6-8+ years of progressive FMCG/CPG marketing experience, including ownership of a large-scale brand or commercially material portfolio. Proven ability to translate consumer, shopper, category and competitive insights into brand strategy and commercial action. Demonstrated leadership of integrated campaigns and complex 360-degree platforms across media, digital, experiential, PR, shopper and customer activation. Strong commercial and financial acumen, including AOP, P&L drivers, A&M allocation, ROI evaluation, RGM and customer/channel economics. Proven success influencing senior Sales and cross-functional stakeholders, constructively challenging plans and mobilizing teams without direct authority. Experience managing strategic partnerships, sponsorships or rights-based assets is strongly preferred. Excellent executive communication and storytelling skills; fluent written and spoken Turkish and English.",pepsicodmksg@pepsico.com,https://www.linkedin.com/company/pepsico,PepsiCo,https://digitalassets.pepsico.com/transform/7c417867-1251-4602-8b69-1ea452a03bbe/Pepsico-logo-footer?w=3840&q=75,Food and Beverage Services,,Public Company,http://www.pepsico.com,"Purchase, New York","PepsiCo is a playground for curious people. We invite thinkers, doers, and changemakers to champion innovation, take calculated risks, and challenge the status quo. From executives to team members on the front lines, we’re excited about the future. We take chances. Together, we dare to make the world a better place.
- 
-Our associates are the magic ingredient. Each of them plays an integral role in helping create deep connections between people and our products. Think about your last group celebration: Chances are, one of our iconic brands was by your side. At PepsiCo, you’re invited to be a part of a global team of innovators who make, move, and sell these products—which are enjoyed by more than 1 billion people a day.
- 
-A career at PepsiCo means working in a culture where everyone’s welcome. Here, you can dare to be yourself. No matter who you are or where you’re from, you can influence the people around you and the world at large. By showing up, you’ll have the opportunity to learn, develop and grow your skills for the future. Our supportive teams can fuel your professional goals to make a global impact on people and the planet. 
-
-Join us. Dare for Better.",https://tr.linkedin.com/jobs/view/senior-brand-manager-doritos-at-pepsico-4485077768,2027-03-23,
