@@ -1,4 +1,59 @@
 Job Title,Job Type,Job Qualifications,Job Experience,Job Location,Job Field,Date Posted,Deadline,Job Description,Application,Company URL,Company Name,Company Logo,Company Industry,Company Founded,Company Type,Company Website,Company Address,Company Details,Job URL,Estimated Deadline,Salary Range
+Digital Signal Processing (DSP) & SDR Engineer,Full-time,Master's Degree,,"Ankara, Türkiye","Technology, Information and Internet",2026-11-30,2027-03-25,"Digital Signal Processing (DSP) & SDR Engineer We are looking for a DSP & SDR Engineer with excellent signal processing fundamentals, strong software development skills, and hands-on RF experience to develop high-performance, real-time signal processing systems. The ideal candidate is equally comfortable deriving an algorithm on paper, prototyping it in Python, implementing it in C++, and validating its performance in an RF laboratory. Key Responsibilities.
+
+• Research, design, implement, and validate DSP algorithms for signal acquisition, detection, characterization, classification, identification, demodulation, and decoding.
+
+• Conduct literature reviews, evaluate candidate algorithms, and translate theoretical concepts into practical implementations.
+
+• Develop real-time and offline signal processing pipelines using GNU Radio, Python, and C/C++ in Linux environments.
+
+• Optimize signal processing workloads across heterogeneous CPU, GPU, and FPGA architectures to meet demanding throughput and latency requirements.
+
+• Build, operate, and troubleshoot laboratory-based SDR setups and synchronized multi-channel receiver systems.
+
+• Perform RF measurements, link budget calculations, noise figure analysis, and end-to-end system performance evaluations.
+
+• Develop SDR interfaces, device drivers, automated test frameworks, and performance evaluation tools.
+
+• Collaborate with FPGA, RF, antenna, and software engineers on system design, integration, and validation.
+
+• Maintain technical documentation for in-house algorithms, intellectual property (IP), and software. Minimum Qualifications
+
+• Bachelor's degree in Electrical and Electronics Engineering or a closely related discipline.
+
+• Minimum of 2 years of hands-on DSP and SDR development experience.
+
+• Excellent mathematical foundations in DSP and communication theory, including Fourier analysis, digital filtering, multirate processing, statistical signal processing, detection theory, modulation, forward error correction (FEC), and synchronization.
+
+• Proficiency in GNU Radio and Python-based DSP development using Num Py and Sci Py.
+
+• Strong C++ programming skills and proficiency in Linux and Git.
+
+• Proficiency in agentic programming workflows and AI-assisted software development, including critical review and validation of generated code.
+
+• Strong understanding of RF fundamentals, link budgets, noise figure, receiver sensitivity, dynamic range, and receiver impairments.
+
+• High proficiency in spectrum analyzer operation and the ability to independently configure and troubleshoot RF laboratory setups using LNAs, attenuators, couplers, bias tees, DC blocks, splitters, adapters, and coaxial cables.
+
+• Good understanding of timing and frequency synchronization, including 1 PPS signals, 10 MHz references, GPS-disciplined oscillators (GPSDOs), clock stability, and phase coherence. Preferred Qualifications
+
+• Knowledge of Electronic Warfare (EW), Electronic Support Measures (ESM), Direction Finding (DF), Pulse Descriptor Words (PDWs), and radar Electronic Intelligence (ELINT) is highly desirable.
+
+• Experience with GPU-accelerated signal processing using NVIDIA CUDA, Cu Py, and NVIDIA Holoscan.
+
+• Knowledge of FPGA architectures, fixed-point arithmetic, hardware-accelerated DSP, and heterogeneous computing.
+
+• Experience with FPGA development platforms incorporating Analog Devices ADCs, DACs, or RF transceivers.
+
+• Experience with SDR platforms such as USRP, blade RF, Hack RF, and RTL-SDR.
+
+• Experience with synchronized, phase-coherent multi-channel receiver systems.
+
+• Experience developing custom GNU Radio out-of-tree (OOT) modules.
+
+• Proficiency in operating vector network analyzers (VNAs) and RF signal generators.
+
+• Master's degree or higher in a relevant discipline.",https://calico-teknoloji.com/careers,https://www.linkedin.com/company/calico-teknoloji,Calico Teknoloji,https://calico-teknoloji.com/calico_filled_theme_dark.svg,"Technology, Information and Internet",2025,Privately Held,https://calico-teknoloji.com/,,"Our expertise in Software Defined Radios, DSP, SIGINT, ELINT, Passive Surveillance, and Geospatial Intelligence and our plug and play solutions in air traffic control, air surveillance, drone protection, and situational awareness provide our customers with the tools to adapt and succeed in a rapidly changing modern environment.",https://tr.linkedin.com/jobs/view/digital-signal-processing-dsp-sdr-engineer-at-calico-teknoloji-4504245820,2027-03-25,
 Çevre Mühendisi,Full-time,,,Ataşehir,Administration & Operations,2026-12-25,2027-03-25,"En az 3 yıl deneyimli, MS office programlarına hakim, autocad kullanabilen, iyi derecede İngilizce bilgisi olan, seyahat engeli olmayan, askerliğini yapmış, Çevre Mühendisliği bölümünden mezun adayların başvurularını info. turkey@bayercompany. com adresine bekliyoruz.",info.turkey@bayercompany.com,https://tr.linkedin.com/company/bayerwatersolutions,Bayer WaterSolutions Türkiye,https://media.licdn.com/dms/image/v2/C560BAQGoQohwVtPEAw/company-logo_200_200/company-logo_200_200/0/1630572978606/bayerwatersolutions_logo?e=2147483647&v=beta&t=f0iGNlmF9vL-tphpIWLPaOqRztbX-q1oj18hWA8KA4Y,,,,http://www.bayercompany.com,,"Bayer, Kurucumuz Selim Bayer’in 40 yıllık sektör deneyimi rehberliğinde ve liderliğinde, su, atık su, enerji konularında yeni proje ve mevcut sistemlerin iyileştirilmesine yönelik, müşterilerine özel, sürdürülebilir çözümler sunmaktadır. Gelişmiş yüksek teknoloji ürünlerimiz ve ekipmanlarımızla kaliteli mühendislik hizmeti eşliğinde, projeleriniz, tesisiniz ve yatırımlarınız ile ilgili maliyet etkin, düşük ilk yatırım maliyetli, kısa sürede kendini ödeyebilen sistemler kuruyoruz..
 Temiz su, atık su arıtma, enerji verimliliği, arıtma çamurlarının bertarafı ve enerji elde edilmesi konularındaki son teknoloji çözümlerimizi keşfedin!..",https://tr.linkedin.com/jobs/view/%C3%A7evre-m%C3%BChendisi-at-bayer-watersolutions-t%C3%BCrkiye-4504267753,2027-03-25,
 Veri Mühendisi,Full-time,Master's Degree,,"İzmir, Türkiye",Information Technology,2026-12-19,2027-03-25,"Biz Kimiz? Bilkom, Koç Topluluğu şirketlerinden biri ve Fortune Global 500’de yer alan tek Türk şirketler grubunun bir parçası olarak, Türkiye’nin önde gelen teknoloji distribütörlerinden biridir. Bilkom’un marka portföyü; bilgi ve iletişim teknolojileri ile tüketici elektroniği kategorilerinde faaliyet gösteren önde gelen küresel markaları içermektedir. Bilkom, bu seçkin küresel markalar için Bilkom Plus hizmet paketi kapsamında katma değerli hizmetler sunarak güçlü bir iş ortağı olarak hareket etmektedir. Bilkom’da öncelikli odağımız insandır. Başarımızın; özgürlük, açık iletişim ve çeşitliliği değerli kılan bir iş yeri kültürü ile beslendiğine inanıyoruz. %71’lik iç terfi oranımız ve bizi sürekli olarak “Çalışılacak En İyi Yerler” arasına taşıyan yüksek çalışan bağlılığı oranımız ile sürekli gelişimi destekleyen bir çalışma ortamı sunuyoruz. Yapay zekâ girişimlerimiz ve modern dijital altyapımız ile çalışan deneyimini geliştiriyoruz. Ayrıca, liderlik gelişim programlarımız ve genç yetenek projelerimiz aracılığıyla farklı nesiller arasında yüksek uyumu sağlıyoruz. Teknoloji ve inovasyonun ön saflarında yer alan bu dinamik ekibin bir parçası olmak istiyorsanız, sizi bu pozisyona başvurmaya davet ediyoruz. Katkılarınız, devam eden başarımızı ileriye taşımada hayati bir rol oynayabilir. Neler Bekliyoruz? Bilgisayar, Yazılım, Endüstri Mühendisliği, İstatistik, Matematik veya ilgili bölümlerden mezun, Veri mühendisliği veya veri ambarı alanında en az 5 yıl deneyimli; en az bir veri ambarı projesinde tasarımdan canlıya geçişe kadar aktif rol almış,İş birimleriyle doğrudan çalışarak ihtiyaç analizi, çözüm geliştirme ve proje koordinasyonu süreçlerini yürütmüş, Teknik konuları iş birimlerine ve yöneticilere anlaşılır şekilde aktarabilen, güçlü iletişim ve paydaş yönetimi becerilerine sahip, Sorumluluk ve inisiyatif alan, teknik kararlara yön verebilen, ekip arkadaşlarının gelişimine destek olan ve zamanla liderlik sorumluluğu üstlenmeye istekli,İleri seviyede SQL bilgisine sahip; SQL Server (T-SQL) üzerinde geliştirme ve performans optimizasyonu deneyimi olan, Boyutsal veri modelleme (yıldız şema) ve katmanlı veri ambarı mimarisi konusunda deneyimli, Python ve Airflow ile veri akışları geliştirmiş; dbt veya benzeri bir dönüşüm aracı kullanmış, Power BI ve semantik model (SSAS Tabular, DAX) konularında bilgi sahibi, Git ile sürüm yönetimi ve CI/CD süreçlerine hâkim,İyi derecede İngilizce bilen ve İzmir'de ikamet eden/edebilecek. Tercih Sebepleri SAP S/4 HANA veri yapıları hakkında bilgi sahibi olmak, Microsoft Fabric veya Azure veri servisleriyle çalışmış olmak, Veri kalitesi, veri kataloğu ve lineage araçlarını (ör. Open Metadata) kullanmış olmak, LLM, RAG ve yapay zekâ ajanları hakkında bilgi sahibi olmak; geliştirmede yapay zekâ destekli kodlama araçlarını kullanmak, Linux ve Docker ortamlarında çalışmış olmak. Seni Neler Bekliyor? Satış, stok, tedarik ve finans ekipleriyle yakın çalışarak veri ihtiyaçlarını analiz etmek ve uygulanabilir teknik çözümlere dönüştürmek, Kurumsal veri ambarımızın kuruluşunda yer almak; veri modellerini tasarlamak, geliştirmek ve performanslarını optimize etmek, SAP, API ve dosya kaynaklarından gelen veriler için ETL/ELT süreçlerini geliştirmek ve yönetmek, Ortak KPI tanımlarını iş birimleriyle netleştirerek semantik modellere ve raporlamaya güvenilir veri sağlamak, Veri kalitesi, güvenliği, yönetişimi ve KVKK uyumuna yönelik teknik süreçleri yürütmek, Yapay zekâ projeleri ve ajanları için güvenilir veri altyapısı hazırlamak,İş birimleri, teknik ekipler ve danışman firmalar arasında koordinasyon sağlamak; iş kalitesini ve öncelikleri takip etmek, Teknik standartların, dokümantasyonun ve kurumsal bilgi birikiminin oluşmasına öncülük etmek. Neden Bilkom? Koç Akademi ve yapay zekâ odaklı programlar aracılığıyla öğrenme ve gelişim fırsatları,Çalışanları ve ailelerini kapsayan kapsamlı özel sağlık sigortası, Bireysel ihtiyaçlara göre uyarlanmış esnek yan hak paketi (Flextra), Koç Topluluğu şirketleri ve geniş bir iş ortağı ağı genelinde özel indirimler, ayrıcalıklı hizmetler ve kampanyalar sunan Koç Ailem üyeliği,Özel Bilkom ayrıcalıkları, kurum içi indirimler ve ek Koç Topluluğu avantajları, En yeni teknolojik cihazlar (üst segment akıllı telefon ve bilgisayar), Koç Topluluğu genelinde fonksiyonlar arası rotasyon ve kurum içi kariyer fırsatları, Takdir ve ödüllendirme programları, Kişisel dönüm noktaları ve özel günler için hediyeler ve yan haklar, Sosyal etki girişimlerini destekleyen gönüllülük faaliyetleri.",http://www.bilkom.com.tr,https://tr.linkedin.com/company/bilkom,Bilkom,https://media.licdn.com/dms/image/v2/D4D0BAQE1nnAhQ5IuBg/company-logo_200_200/B4DaHHT33pJsAE-/0/1794345238245/bilkom_logo?e=2147483647&v=beta&t=ipiecIX_DmWhLYH2AfA_r3Oid5DuK1bx7W53gsrMuz8,,,,http://www.bilkom.com.tr,,"“Dijital Yaşam Koçu” vizyonuyla hareket eden Bilkom, Türkiye’nin önde gelen Bilgi ve İletişim Teknolojileri (ICT) dağıtıcılarından biridir.
@@ -5409,45 +5464,3 @@ ISTANBUL’74 produces and curates exhibitions for a wide range of established, 
 Since 2010, ISTANBUL’74 has also been curating and organizing The IST. International Arts & Culture Festival (IST. Festival), an annual, multidisciplinary festival that connects international leaders in art, design, fashion, film, music, literature and architecture with their counterparts in Turkey, promoting open dialogue and creative collaborations around the globe. Open to the public, IST. FESTIVAL is a three-day long, public event with panels, talks, workshops, exclusive screenings, and exhibitions, all part of ISTANBUL’74’s dedication to cultivating community engagement and artistic education. Starting in 2019, with a vision to travel beyond borders, IST. Festival broadened its reach to a wider global audience, launching new biannual editions, to premiere in Rome.
 ISTANBUL’74 is made up of several distinct components: ‘74GALLERY, an art gallery that produces exhibitions and private events with local and international artists, ‘74STUDIO, a full service creative branding and communications agency; ‘74FILM, a production house and studio focusing on video conceptualization, development and production; ‘74ESCAPE, an online diary showcasing travel experiences and insights from around the world with a concept store that features special collaborations and limited edition collections.",https://tr.linkedin.com/jobs/view/executive-assistant-at-istanbul-74-arts-and-culture-platform-4503100049,2027-03-23,
 Kıdemli Dijital Pazarlama Uzmanı,Full-time,Master's Degree,,İzmir,Travel Arrangements,2026-11-26,2027-03-23,"Performance Marketing | Social Media | SEO | Creative Hakkımızda Yunan Adaları seyahat pazarının öncü markalarından Feribotlines olarak geçtiğimiz yıl yüzbinlerce yolcuya hizmet verdik. Feribot bileti, otel, tatil paketleri, cruise seyahatleri, vize hizmetleri ve seyahat teknolojileri alanlarında faaliyetlerimizi genişletiyoruz. Mevcut markalarımızın dijital performansını artıracak, yeni markalarımızın lansman ve büyüme süreçlerinde aktif sorumluluk alacak, analitik düşünme yeteneği ile yaratıcı bakış açısını bir araya getirebilen Kıdemli Dijital Pazarlama Uzmanıarıyoruz. Görev ve Sorumluluklar Performans Pazarlama ve Reklam Yönetimi Meta Ads ve Google Ads reklam hesaplarının uçtan uca yönetilmesi, Satış ve dönüşüm odaklı reklam stratejilerinin geliştirilmesi, Reklam bütçelerinin planlanması, yönetilmesi ve optimize edilmesi, Yeniden pazarlama ve yeni müşteri kazanım kampanyalarının oluşturulması, A/B testlerinin gerçekleştirilmesi ve başarılı kampanyaların ölçeklendirilmesi, ROAS, ROI, CAC, CPA, CTR ve dönüşüm oranlarının takip edilmesi, Google Analytics 4, Google Tag Manager, Meta Pixel ve Conversion API süreçlerinin yönetilmesi, Reklam performansının satış ve kârlılık verileriyle birlikte değerlendirilmesi. Sosyal Medya ve İçerik Yönetimi Markalarımızın Instagram, Facebook, Tik Tok, You Tube ve Linked In hesaplarının yönetilmesi, Aylık ve haftalık içerik takvimlerinin hazırlanması, Markaların kurumsal kimliğine uygun görsel, video, Reels ve Story içeriklerinin üretilmesi, Sosyal medya trendlerinin takip edilmesi ve markalara uyarlanması, Organik erişim, etkileşim ve takipçi büyümesinin sağlanması, Influencer ve UGC içerik çalışmalarının planlanması ve yürütülmesi. SEO ve Organik Büyüme Markalarımızın SEO stratejilerinin oluşturulması ve uygulanması, Anahtar kelime araştırmalarının ve rakip analizlerinin gerçekleştirilmesi, SEO uyumlu içeriklerin hazırlanması ve yayımlanması, Sayfa başlıkları, meta açıklamaları, kategori ve ürün sayfalarının optimize edilmesi, Google Search Console üzerinden organik performansın takip edilmesi, Teknik SEO ihtiyaçlarının belirlenmesi ve yazılım ekibiyle koordinasyonunun sağlanması, Yapay zekâ destekli arama platformlarında marka görünürlüğünü artıracak çalışmaların yürütülmesi. Kreatif Üretim ve Kampanya Geliştirme Satış odaklı reklam görsellerinin ve videolarının hazırlanması, Kampanya konseptleri, sloganlar, reklam metinleri ve video senaryolarının geliştirilmesi, Farklı fiyat sunumlarının ve reklam mesajlarının test edilmesi, Yapay zekâ destekli görsel, video ve içerik üretim araçlarının aktif kullanılması, Yeni markaların dijital lansman süreçlerinin planlanması ve yürütülmesi, Türkiye'deki ve dünyadaki başarılı seyahat markalarının pazarlama uygulamalarının takip edilmesi. Analiz ve Raporlama Marka ve kanal bazlı günlük, haftalık ve aylık performans raporlarının hazırlanması, Satış verilerinin analiz edilerek yeni büyüme fırsatlarının belirlenmesi, Rakiplerin reklam, kampanya ve fiyatlandırma stratejilerinin takip edilmesi, Web sitelerinin satış dönüşüm oranlarını artıracak önerilerin geliştirilmesi, Dijital pazarlama faaliyetlerinin doğrudan şirket yönetimine raporlanması. Aranan Nitelikler Dijital pazarlama alanında en az 3 yıl, tercihen 5 yıl ve üzeri deneyim sahibi, Meta Ads ve Google Ads platformlarında ileri düzey bilgiye sahip, Yüksek bütçeli ve satış odaklı reklam hesaplarını bizzat yönetmiş, SEO ve organik trafik geliştirme konusunda deneyimli, Sosyal medya hesaplarını stratejik ve operasyonel olarak yönetebilen, Chat GPT ve güncel yapay zekâ destekli içerik üretim araçlarına hâkim, Google Analytics 4, Google Tag Manager ve Google Search Console konusunda deneyimli, Tercihen Semrush, Ahrefs veya benzeri SEO araçlarını kullanabilen, Reklam metni yazarlığı ve yaratıcı içerik üretimi konusunda yetenekli, Birden fazla markanın dijital pazarlama süreçlerini eş zamanlı yönetebilecek planlama becerisine sahip, Analitik düşünme, problem çözme ve veriye dayalı karar alma yetkinliği gelişmiş, Satış, büyüme ve kârlılık odaklı çalışabilen,İnisiyatif alabilen, araştırmacı ve yenilikleri yakından takip eden, Tercihen turizm, seyahat teknolojileri, e-ticaret veya dijital reklam ajansı deneyimine sahip, Tercihen iyi seviyede İngilizce bilen. Bu Pozisyondan Beklentimiz Dijital pazarlama süreçlerimizin tamamında aktif sorumluluk üstlenecek, kendi kampanyalarını geliştirebilecek, içeriklerini üretebilecek, reklamlarını yönetebilecek ve elde ettiği sonuçları analiz ederek sürekli iyileştirebilecek bir ekip arkadaşı arıyoruz. Yeni markaların sıfırdan büyütülmesi, satış hacimlerinin artırılması ve sürdürülebilir müşteri kazanımı bu pozisyonun temel başarı kriterleri arasında yer almaktadır. Başvurularda Adayların özgeçmişleriyle birlikte aşağıdaki çalışmalardan örnekler paylaşmalarını rica ediyoruz. Daha önce yönettikleri reklam kampanyaları ve elde ettikleri sonuçlar Yönettikleri aylık reklam bütçeleri Yönettikleri sosyal medya hesaplarıGerçekleştirdikleri SEO çalışmaları ve organik trafik artışlarıVarsa sıfırdan büyüttükleri marka veya projeler.",http://www.feribotlines.com,https://www.linkedin.com/company/feribotlinestr,Feribotlines,https://media.licdn.com/dms/image/v2/D4D0BAQE5lEp_E_Tpow/company-logo_200_200/B4DZs2gWaiI8AM-/0/1766146009458?e=2147483647&v=beta&t=QretmF5UI6gJH56KnvLhuTKAVkYMb6TyOocDnWsGSfE,Travel Arrangements,2017,Privately Held,http://www.feribotlines.com,,Yunan Adaları tatilinin indirim ve fırsatlarla dolu firması.,https://tr.linkedin.com/jobs/view/k%C4%B1demli-dijital-pazarlama-uzman%C4%B1-at-feribotlines-4502829388,2027-03-23,
-Tur Satış ve Rezervasyon Danışmanı,Full-time,Master's Degree,,Ankara,Administration & Operations,2026-12-16,2027-03-23,"Gezimall Turizm olarak yurt içi ve yurt dışı turlarımız için Ankara ofisimizde görev alacak, turizm sektöründe deneyimli Tur Satış ve Rezervasyon Danışmanı arıyoruz. GÖREVLER.
-
-• Telefon ve mesajla gelen tur taleplerini yanıtlamak ve satışa dönüştürmek
-
-• Rezervasyonları sisteme girmek ve takip etmek
-
-• Paket tur ve özel tur programlarının hazırlanmasına destek olmak
-
-• Misafirleri kampanyalar, hizmetler ve değişiklikler hakkında bilgilendirmek
-
-• Acenteler, oteller ve turizm kuruluşlarıyla iletişimi yürütmek ARANAN NİTELİKLER
-
-• Turizm sektöründe en az 1 yıl deneyim (tercihen seyahat acentesi, tur satış veya rezervasyon)
-
-• Güçlü iletişim becerisi ve düzgün diksiyon
-
-• Satış, planlama ve organizasyon becerisi
-
-• Müşteri memnuniyeti odaklı çalışma
-
-• Ankara'da ikamet etmek
-
-• Seyahat engeli bulunmamak
-
-• Erkek adaylar için askerliğini tamamlamış veya muaf olmakÜCRET VE YAN HAKLAR
-
-• Asgari ücret + satış primi + yemekÇALIŞMA SAATLERİ
-
-• Cumartesi dahil 09: 30 – 19: 00 Başvururken maaş beklentinizi ve turizm deneyiminizi belirtmenizi rica ederiz.",http://www.gezimall.com.tr,https://tr.linkedin.com/company/gezimall-turizm,Gezimall Turizm,https://media.licdn.com/dms/image/v2/C560BAQHOYmPJkN1yhw/company-logo_200_200/company-logo_200_200/0/1630666274786?e=2147483647&v=beta&t=Vg1rt3uz7LoZ-fkQA4aL6xctwdP5eWQ2JB64tFOWi60,,,,http://www.gezimall.com.tr,,"Gezimall Turizm, 2012'den bu yana Ankara Kızılay'daki merkezinden binlerce misafirine güvenli, konforlu ve keyifli seyahatler planlayan bir seyahat acentesidir.
-
-Neler yapıyoruz?
-• Yurt içi turlar: Kapadokya, Karadeniz, Ege, Güneydoğu Anadolu ve daha fazlası
-• Yurt dışı turlar: Avrupa, Balkanlar, Kafkasya, Noel pazarları
-• Günübirlik ve hafta sonu turları (Ankara çıkışlı)
-• Okul ve eğitim gezileri
-• Firmalara ve topluluklara özel turlar, toplantı ve seminer organizasyonları
-• Otel rezervasyonu ve uçak bileti
-
-Misyonumuz misafirlerimize güvenli ve kusursuz seyahatler sunmak. Vizyonumuz ise daha fazla insanı keşfetmenin mutluluğuyla buluşturmak.
-
-📞 0312 433 44 00 (telefon ve WhatsApp)
-🌐 www.gezimall.com.tr",https://tr.linkedin.com/jobs/view/tur-sat%C4%B1%C5%9F-ve-rezervasyon-dan%C4%B1%C5%9Fman%C4%B1-at-gezimall-turizm-4503171515,2027-03-23,
