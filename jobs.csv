@@ -724,3 +724,81 @@ The group operates in more than 55 countries, covering all continents. Ravago is
 Ravago’s investment in Turkey dates back to 1998. The Group operates in 13 locations in Turkey. Ravago is among the leading plastic compound producers in Turkey and the leading plastics & chemical additives distributor of leading global brands. Ravago Group in Turkey currently has a workforce more than 1300 employees.
 
 For more information, please visit the Ravago website: www.ravagoturkiye.com",https://tr.linkedin.com/jobs/view/inside-sales-responsible-at-ravago-t%C3%BCrkiye-4504768853,2027-03-28,
+Emlak Danışmanı,Full-time,,,Pursaklar,,2026-12-07,2027-03-28,-,,,Turpa iskele,https://static.licdn.com/aero-v1/sc/h/xlk678jv0tjp79pv10kglzkf,,,,,,,https://tr.linkedin.com/jobs/view/emlak-dan%C4%B1%C5%9Fman%C4%B1-4504733925,2027-03-28,
+DevOps Platform Engineer - Hepsi Finansal,Full-time,Master's Degree,3 - 5 Years,"İstanbul, Türkiye",Information Technology,2026-12-07,2027-03-28,"At Hepsiburada, we are driven by our mission to improve people's lives by developing innovative products and services. Prioritizing customer satisfaction, we offer over 280 million products across more than 30 categories. Through our marketplace model, we bring together over 100, 000 businesses. With Türkiye’s and the region's largest Smart Operations Center, industry-leading R&D initiatives, and innovative solutions, we contribute significantly to the growth of the e-commerce ecosystem. For the past two years, we have proudly held the title of Turkey's most recommended e-commerce platform. Through our innovative services like Hepsi JET, Hepsipay, Hepsi Lojistik, Hepsi Ad, and Hepsiburada Global, we create value for all our stakeholders. Committed to harnessing technology for social benefit, our “Technology Empowerment for Women Entrepreneurs” program has connected thousands of women entrepreneurs with e-commerce, supporting their growth. Our goal is to leverage digitalization and e-commerce to enable greater economic participation. With 25 years of experience driven by innovation and entrepreneurship, we proudly continue our journey as “Türkiye’s Hepsiburada” and the first and only Turkish company listed on NASDAQ, the world's leading technology exchange. For our colleagues, we offer a work environment that supports creating together and adding more meaning to our work. As a team full of opportunities, we are happy to develop, produce and succeed together. If you want to be part of a team that creates value for everyone and makes life easier through innovative products and services—and contribute to exciting success stories—the future starts here. Key Responsibilities:
+
+• Install, configure, and manage Linux-based on-premise infrastructure (bare-metal & virtualized).
+
+• Operate and optimize Kubernetes clusters and Helm-based application deployments.
+
+• Administer and extend Git Lab(self hosted) CI/CD infrastructure used across teams.
+
+• Manage configuration automation using Salt, Terraform, and Ansible.
+
+• Own traffic management and routing logic using CDN, Envoy, ingress controllers, and load balancing.
+
+• Maintain internal observability platform (Prometheus, Grafana, ELK).
+
+• Manage storage and caching infrastructure (S 3-compatible object storage, Varnish).
+
+• Implement DNS and service discovery solutions with Core DNS.
+
+• Monitor system health, investigate incidents, and implement long-term reliability solutions.
+
+• Collaborate closely with development teams to support platform integrations and deployment workflows.
+
+• Implement and manage secrets management workflows using Hashi Corp Vault. Required Qualifications:
+
+• Fluency in English is essential for documentation and cross-team communication.
+
+• 5+ years of experience in Dev Ops, SRE, or infrastructure engineering roles.
+
+• Strong knowledge of Linux system administration in production environments.
+
+• Hands-on experience with Kubernetes and Helm in on-premise setups.
+
+• Proven experience in automating infrastructure with tools like Salt, Terraform, and Ansible.
+
+• Familiarity with CI/CD toolchains (especially Git Lab CI).
+
+• Strong understanding of networking, DNS, traffic routing, and load balancing.
+
+• Experience with observability platforms and incident response.
+
+• Effective collaboration and communication skills in cross-functional engineering teams.
+
+• Secrets Management: Hashi Corp Vault. Preferred Qualifications:
+
+• Experience operating CDN and edge-cache solutions.
+
+• Familiarity with object storage systems and caching strategies.
+
+• Knowledge of Envoy or other modern service proxies.
+
+• Experience implementing and operating Hashi Corp Vault.
+
+• Proficiency in scripting languages (e. g., Python, Bash) for automation.
+
+• Exposure to high-availability systems and disaster recovery planning. Technology Stack:
+
+• Infrastructure: Bare-metal / VM-based on-prem systems
+
+• Containers & Orchestration: Kubernetes, Helm
+
+• Automation: Salt, Terraform, Ansible, Bash, Python
+
+• CI/CD Tools: Git Lab
+
+• Monitoring & Logging: Prometheus, Grafana, ELK Stack
+
+• Traffic Management: CDN, Envoy, ingress controllers, load balancing, service routing
+
+• Storage & Caching: S 3-compatible object storage, Varnish
+
+• Operating Systems: Linux (Ubuntu, Oracle Linux, RHEL variants)
+
+• DNS & Discovery: Core DNShttps://medium. com/hepsiburadatechhttps://stackshare. io/hepsiburada""Bu ilan sebebiyle yapacağınız başvurular aracılığıyla toplanacak kişisel verileriniz veri sorumlusu D-Market Elektronik Hizmetler ve Ticaret A.Ş (“Hepsiburada”) tarafından 6698 sayılı Kişisel Verilerin Korunması Kanunu (“KVKK”) ve ilgili mevzuat kapsamında iş başvuru süreçlerinin yürütülmesi amacıyla otomatik yollarla işlenecektir. Detaylı bilgi için lütfen Aydınlatma Metni’ndekiÇalışan Adayı (https://www. hepsiburada. com/kisisel-verilerin-korunmasi) kişi kategorisini inceleyiniz.”",https://medium.com/hepsiburadatechhttps://stackshare.io/hepsiburada,https://tr.linkedin.com/company/hepsiburada,Hepsiburada,https://media.licdn.com/dms/image/v2/D560BAQEmWlBAEVYriw/company-logo_200_200/B56ZtJ_4dDHgAI-/0/1766473042239/hepsiburada_logo?e=2147483647&v=beta&t=UwjEWeesoG3XkGRJ-6a42U9ZTG5QpJhDNQ2wEsEZFXk,,,,http://www.hepsiburada.com,,"At Hepsiburada, we are driven by our mission to improve people's lives by developing innovative products and services. Prioritizing customer satisfaction, we offer over 280 million products across more than 30 categories. Through our marketplace model, we bring together over 100,000 businesses. With Türkiye’s and the region's largest Smart Operations Center, industry-leading R&D initiatives, and innovative solutions, we contribute significantly to the growth of the e-commerce ecosystem. For the past two years, we have proudly held the title of Türkiye's most recommended e-commerce platform.
+
+Through our innovative services like HepsiJET, Hepsipay, HepsiLojistik, HepsiAd, and Hepsiburada Global, we create value for all our stakeholders. Committed to harnessing technology for social benefit, our “Technology Empowerment for Women Entrepreneurs” program has connected thousands of women entrepreneurs with e-commerce, supporting their growth. Our goal is to leverage digitalization and e-commerce to enable greater economic participation.
+
+With 25 years of experience driven by innovation and entrepreneurship, we proudly continue our journey as “Türkiye’s Hepsiburada” and the first and only company representing Türkiye and listed on NASDAQ, the world's leading technology exchange.",https://tr.linkedin.com/jobs/view/devops-platform-engineer-hepsi-finansal-at-hepsiburada-nasdaq-heps-4505569889,2027-03-28,
