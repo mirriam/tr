@@ -28155,3 +28155,139 @@ Our customers in diverse industries focus on their core business while we take c
 Our services range from workwear and cleanroom textiles, mats, industrial wipers, and washroom products to textiles for hotels, restaurants, and healthcare. The comprehensive service includes textile supply, washing and maintenance, and end-of-life recycling.
 
 Sustainability is the cornerstone of our operations. Our decisions are guided by our purpose of caring for people and our planet. An essential part of our business is avoiding overproduction and minimising the use of natural resources. With our experience of over 175 years, we reflect on a legacy of innovation, resilience, and sustainable practices. We remain dedicated to exceeding customer expectations with circular and forward-thinking solutions.",https://tr.linkedin.com/jobs/view/high-value-sales-representative-at-lindstr%C3%B6m-4490448838,2027-04-02,,High Value Sales Representative,"We are all part of Lindström’s sustainable growth story. Get ready to work in an innovative and global textile service business where your commercial impact is visible. We care in every thread – dare to grow and shine with us. We are now seeking a driven and customer-focused High Value Sales Representative reporting to Managing Director Turkiye to join our High Value Sales team in Türkiye. In this role, you will create your own sales portfolio, open new doors in the field and build long-term customer relationships by turning business needs into tailored, value-based textile service solutions. Become a Lindströmer and help us make a difference! Your key contribution areas As a key member of the High Value Sales team, you will own the end-to-end sales process, from identifying opportunities and engaging decision-makers to negotiating contracts and securing profitable, sustainable growth. Your key responsibilities will include: Create and develop a strong new-customer portfolio through proactive field visits, networking, prospecting and lead generation. Manage a portfolio of high-value opportunities with strong pipeline discipline, including forecasting, opportunity prioritisation, conversion management and CRM accuracy Leadcomplex consultative sales processes, engaging multiple stakeholders and senior decision-makers to uncover operational, financial and sustainability-related business needs. Understand customer needs and pain points, build a compelling value proposition and recommend the most suitable service solution. Prepare and deliver persuasive customer presentations, manage negotiations and successfully close contracts while protecting sales profitability. Achieve or exceed sales targets and KPIs, maintain accurate CRM records and continuously improve your sales tactics using data, feedback and market intelligence. What helps you to shine in this role? You are a resilient and self-motivated B 2 B sales professional who enjoys being in the field, creating opportunities and taking ownership of results. You combine customer focus with strong commercial judgement and can move the conversation beyond price by clearly demonstrating value. A bachelor’s degree in Business, Marketing or a related field. 5 years of proven B 2 B sales experience in a service business; industrial or solution-sales experience is considered an advantage. A demonstrated track record of winning new business and consistently delivering against ambitious sales targets. Experience managing longer and more complex sales cycles involving multiple stakeholders and senior-level decision-makers. Strong communication, presentation and negotiation skills in Turkish, with working proficiency in English. You will also bring A systematic, data-led approach to pipeline tracking, reporting and continuous development. Confidence, autonomy and excellent time-management skills, balanced with a collaborative team mindset. Familiarity with CRM and sales-tracking tools, and a willingness to continuously learn new products, services and sales techniques. A valid driving licence and readiness for frequent customer visits in the assigned region. Your key people You will be part of our High Value Sales team and report to the Managing Director Türkiye. You will work closely with local sales and business unit teams, Marketing, Design and Operations to ensure a smooth customer journey and timely delivery of the agreed solutions. Externally, you will build trusted relationships with customer decision-makers and act as a credible commercial partner throughout the sales process. What we offer A high-impact commercial role where you can build a market, create lasting customer value and directly contribute to Lindström’s sustainable growth. A competitive fixed salary, a performance-based incentive opportunity and attractive local benefits. Continuous learning, professional development and a visible career path in an international company with more than 175 years of experience. A supportive, purpose-driven environment built around our We Care culture, collaboration and trust. Explore our We Care culture and discover what it is like to work at Lindström. Are you ready to grow and shine with us? The preferred starting date is as soon as possible, subject to mutual agreement. The responsible sales region will be confirmed during the recruitment process. For additional information, please contact: Ediz Deniz Zati, ediz. zati@lindstromgroup. com We look forward to hearing from you! Diversity, equity and inclusion At Lindström, we are dedicated to fostering a workplace where diversity, equity and inclusion are at the core of our values. We welcome and encourage individuals from all backgrounds and minority groups to apply. We believe that our strength lies in our diversity, and we are committed to creating an environment where everyone feels valued, has a sense of belonging and can be their true selves. Lindström is an equal opportunity employer, and we are proud to be a workplace free from discrimination. Founded in 1848 and headquartered in Helsinki, Finland, Lindström operates across Europe and Asia as a forerunner in sustainable textile services. We provide comprehensive solutions for industries including workwear, cleanroom textiles, mats and more. For further information, visit www. lindstromgroup. com.",deep_careers_page,en,We are all part of Lindström’s sustainable growth story. Get ready to work in an innovative and global textile service business where your commercial impact is visible. We care in every thread – dare to grow and shine…
+9ed3fbb28fc95701,posted,2027-01-02T07:05:08.639492,55517,https://turkey.mimusjobs.com/job/electronic-warfare-fpga-engineer-2be2c324df8f0c9a/,Electronic Warfare FPGA Engineer,Full Time,PhD / Doctorate,3 - 5 Years,"Ankara, Türkiye","Technology, Information and Internet",2026-11-27,2027-04-02,"We are seeking an Electronic Warfare FPGA Engineerto implement high-performance signal processing pipelines for SDR, EW/ESM systems. This role sits at the intersection of algorithm development and hardware realization: you will translate advanced DSP, radar, and EW concepts into deterministic, resource-efficient FPGA architectures while remaining hands-on in Python-based algorithm prototyping and validation. You will work closely with algorithm engineers, RF engineers, and embedded/FPGA teams to deliver real-time processing chains—from wideband IQ ingestion to detection, parameter extraction, and reporting—on modern FPGA platforms. Responsibilities DSP & EW Algorithm Implementation.
+
+• Implement FPGA-based DSP pipelines for SDR, ESM, and EW systems.
+
+• Translate Python (Num Py/Sci Py) and C++ algorithm prototypes into synthesizable HDL (VHDL/Verilog/System Verilog).
+
+• Optimize fixed-point representations and manage quantization trade-offs while preserving algorithmic performance.
+
+• Implement and optimize: CORDIC, CIC filters, Half-band filters, Polyphase filter banks (PFB), Perfect reconstruction filter banks, and Multirate DSP architectures.
+
+• Implement high-throughput FFT pipelines and leverage processing gain appropriately. Detection, Radar & ESM Processing
+
+• Implement detection pipelines grounded in signal detection theory, including in-depth CFARvariants and adaptive thresholding.
+
+• Implement radar and ESM-specific processing blocks such as pulse detection, parameter extraction, spectral analysis.
+
+• Contribute to or implement PDW extraction pipelines.
+
+• Translate radar and array signal processing concepts into FPGA-efficient architectures. Digital Communications Processing
+
+• Implement communications processing blocks including: Synchronization (symbol timing recovery, CFO estimation/compensation), Preamble detection and correlation, Pilot-based channel estimation
+
+• Understand SDR architectures and impairments and reflect those constraints in hardware design. Architecture & Hardware Awareness
+
+• Design memory-efficient architectures using: Block RAM (BRAM), Ultra RAM (URAM), External DDR memory
+
+• Architect streaming pipelines with deterministic latency and controlled buffering.
+
+• Implement and optimize high-speed interfaces such as Ethernetand PCIe for data ingress/egress.
+
+• Work with RFSo C and direct RF sampling architectures where applicable. Algorithm Co-Development & Debug
+
+• Debug and improve DSP algorithms in Python as part of the development cycle.
+
+• Maintain high-quality algorithm validation workflows (golden reference models vs. HDL output comparison).
+
+• Use signal inspection tools (e. g., Inspectrum) to analyze captured IQ data and validate hardware behavior.
+
+• Perform bench-level validation using signal generatorsand spectrum analyzers. Verification & Integration
+
+• Develop simulation testbenches and verification infrastructure.
+
+• Use on-chip debug tools (ILA/VIO) for hardware debugging.
+
+• Collaborate with embedded and software engineers to integrate FPGA blocks into larger systems.
+
+• Participate in design reviews and contribute to performance/risk analysis. Minimum Qualifications
+
+• Bachelor’s degree in Electrical Engineering, Computer Engineering, or related field.
+
+• 3+ years of professional FPGA development experiencein DSP, radar, communications, or EW domains.
+
+• Strong foundational knowledge in: DSP theory, SDR architectures, Digital communications fundamentals, Radar signal processing, Signal detection theory
+
+• Deep understanding of CFARand its practical implementation constraints in hardware.
+
+• Experience implementing polyphase filters, CIC filters, CORDIC, and FFT pipelines in FPGA.
+
+• Proficiency in Python (Num Py/Sci Py) for algorithm development and debugging.
+
+• Ability to translate floating-point algorithm prototypes into efficient fixed-point HDL implementations.
+
+• Strong understanding of FPGA memory architectures (BRAM, URAM, DDR).
+
+• Experience with Ethernet and/or PCIe data movement architectures.
+
+• Hands-on experience with RF test equipment (spectrum analyzers, signal generators). Preferred Qualifications
+
+• Prior FPGA implementation of PDW extraction pipelines or ESM systems.
+
+• Familiarity with GNU Radio and SDR-based validation workflows.
+
+• Experience with high-throughput data streaming architectures and timing closure at scale.
+
+• Experience with hardware/software co-design and heterogeneous systems (CPU + FPGA).
+
+• Familiarity with CI/CD pipelines for FPGA builds and regression testing.
+
+• Experience with radar and array signal processing algorithms in FPGA.
+
+• Experience with RFSo C platforms and direct RF sampling systems. Benefits:
+
+• Competitive salary and a comprehensive benefits package, including health insurance and fuel support.
+
+• Continued support for candidates currently enrolled in a master's or doctoral program.
+
+• Opportunities for continuous professional growth and skill development.
+
+• Engage in a collaborative and innovative work environment.
+
+• Enjoy a positive and enriching work environment, situated in a desirable location.",https://calico-teknoloji.com/careers,https://www.linkedin.com/company/calico-teknoloji,Calico Teknoloji,https://calico-teknoloji.com/calico_filled_theme_dark.svg,"Technology, Information and Internet",2025,Privately Held,https://calico-teknoloji.com/,,"Our expertise in Software Defined Radios, DSP, SIGINT, ELINT, Passive Surveillance, and Geospatial Intelligence and our plug and play solutions in air traffic control, air surveillance, drone protection, and situational awareness provide our customers with the tools to adapt and succeed in a rapidly changing modern environment.",https://tr.linkedin.com/jobs/view/electronic-warfare-fpga-engineer-at-calico-teknoloji-4505374552,2027-04-02,,Electronic Warfare FPGA Engineer,"We are seeking an Electronic Warfare FPGA Engineerto implement high-performance signal processing pipelines for SDR, EW/ESM systems. This role sits at the intersection of algorithm development and hardware realization: you will translate advanced DSP, radar, and EW concepts into deterministic, resource-efficient FPGA architectures while remaining hands-on in Python-based algorithm prototyping and validation. You will work closely with algorithm engineers, RF engineers, and embedded/FPGA teams to deliver real-time processing chains—from wideband IQ ingestion to detection, parameter extraction, and reporting—on modern FPGA platforms. Responsibilities DSP & EW Algorithm Implementation.
+• Implement FPGA-based DSP pipelines for SDR, ESM, and EW systems.
+• Translate Python (Num Py/Sci Py) and C++ algorithm prototypes into synthesizable HDL (VHDL/Verilog/System Verilog).
+• Optimize fixed-point representations and manage quantization trade-offs while preserving algorithmic performance.
+• Implement and optimize: CORDIC, CIC filters, Half-band filters, Polyphase filter banks (PFB), Perfect reconstruction filter banks, and Multirate DSP architectures.
+• Implement high-throughput FFT pipelines and leverage processing gain appropriately. Detection, Radar & ESM Processing
+• Implement detection pipelines grounded in signal detection theory, including in-depth CFARvariants and adaptive thresholding.
+• Implement radar and ESM-specific processing blocks such as pulse detection, parameter extraction, spectral analysis.
+• Contribute to or implement PDW extraction pipelines.
+• Translate radar and array signal processing concepts into FPGA-efficient architectures. Digital Communications Processing
+• Implement communications processing blocks including: Synchronization (symbol timing recovery, CFO estimation/compensation), Preamble detection and correlation, Pilot-based channel estimation
+• Understand SDR architectures and impairments and reflect those constraints in hardware design. Architecture & Hardware Awareness
+• Design memory-efficient architectures using: Block RAM (BRAM), Ultra RAM (URAM), External DDR memory
+• Architect streaming pipelines with deterministic latency and controlled buffering.
+• Implement and optimize high-speed interfaces such as Ethernetand PCIe for data ingress/egress.
+• Work with RFSo C and direct RF sampling architectures where applicable. Algorithm Co-Development & Debug
+• Debug and improve DSP algorithms in Python as part of the development cycle.
+• Maintain high-quality algorithm validation workflows (golden reference models vs. HDL output comparison).
+• Use signal inspection tools (e. g., Inspectrum) to analyze captured IQ data and validate hardware behavior.
+• Perform bench-level validation using signal generatorsand spectrum analyzers. Verification & Integration
+• Develop simulation testbenches and verification infrastructure.
+• Use on-chip debug tools (ILA/VIO) for hardware debugging.
+• Collaborate with embedded and software engineers to integrate FPGA blocks into larger systems.
+• Participate in design reviews and contribute to performance/risk analysis. Minimum Qualifications
+• Bachelor’s degree in Electrical Engineering, Computer Engineering, or related field.
+• 3+ years of professional FPGA development experiencein DSP, radar, communications, or EW domains.
+• Strong foundational knowledge in: DSP theory, SDR architectures, Digital communications fundamentals, Radar signal processing, Signal detection theory
+• Deep understanding of CFARand its practical implementation constraints in hardware.
+• Experience implementing polyphase filters, CIC filters, CORDIC, and FFT pipelines in FPGA.
+• Proficiency in Python (Num Py/Sci Py) for algorithm development and debugging.
+• Ability to translate floating-point algorithm prototypes into efficient fixed-point HDL implementations.
+• Strong understanding of FPGA memory architectures (BRAM, URAM, DDR).
+• Experience with Ethernet and/or PCIe data movement architectures.
+• Hands-on experience with RF test equipment (spectrum analyzers, signal generators). Preferred Qualifications
+• Prior FPGA implementation of PDW extraction pipelines or ESM systems.
+• Familiarity with GNU Radio and SDR-based validation workflows.
+• Experience with high-throughput data streaming architectures and timing closure at scale.
+• Experience with hardware/software co-design and heterogeneous systems (CPU + FPGA).
+• Familiarity with CI/CD pipelines for FPGA builds and regression testing.
+• Experience with radar and array signal processing algorithms in FPGA.
+• Experience with RFSo C platforms and direct RF sampling systems. Benefits:
+• Competitive salary and a comprehensive benefits package, including health insurance and fuel support.
+• Continued support for candidates currently enrolled in a master's or doctoral program.
+• Opportunities for continuous professional growth and skill development.
+• Engage in a collaborative and innovative work environment.
+• Enjoy a positive and enriching work environment, situated in a desirable location.",deep_careers_page,en,"We are seeking an Electronic Warfare FPGA Engineerto implement high-performance signal processing pipelines for SDR, EW/ESM systems. This role sits at the intersection of algorithm development and hardware realization…"
